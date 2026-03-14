@@ -8,20 +8,16 @@ void setup() {
     
     pillar();
     main_layout(200,200);
-    table2(125,740);//受付テーブル
+    //受付テーブル
+    table2(125,740);
     
-    HO(900,125);
-    kids(900,785);
-    auto(360,920);
+    // HO(900,125);
+    // kids(900,785);
     
-    chairs();  
-    texts();
+    //chairs();  
+    //texts();
+    //panels();
     
-    panels();
-    
-    table2(0,100);
-    table2(0,280);
-    table2(0,460);
 }
 
 void draw() {
